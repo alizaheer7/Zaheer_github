@@ -10,3 +10,6 @@ p1 = Person ("Zaheer", "CSE")
 
 a= (p1.get_details())
 print(a)
+
+p2=Person ("Name1", "Department1")
+print(p2.get_details())
